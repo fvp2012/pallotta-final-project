@@ -1,0 +1,161 @@
+@font-face {
+  font-family: "Liberation Serif";
+  src: url("fonts/LiberationSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Liberation Serif";
+  src: url("fonts/LiberationSerif-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Liberation Serif";
+  src: url("fonts/LiberationSerif-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --plum: #432653;
+  --gray: #796587;
+  --lavender: #ddd5e3;
+  --paper: #f8f7fa;
+  --text: #29252e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--text); font-family: Arial, sans-serif; font-size: 16px; line-height: 1.65; }
+h1, h2, h3 { font-family: "Liberation Serif", Georgia, serif; color: var(--plum); line-height: 1.2; }
+h1 { font-size: clamp(2rem, 4.5vw, 3.6rem); margin: 0 0 1rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.25rem; }
+p { font-size: 1rem; }
+a:link { color: var(--plum); }
+a:visited { color: #654b75; }
+a:hover { color: #35203f; }
+a:active { color: #24142d; }
+a:focus-visible, button:focus-visible { outline: 3px solid #432653; outline-offset: 4px; }
+header, footer { padding: 1.1rem 6%; }
+header { border-bottom: 1px solid var(--lavender); }
+footer { border-top: 1px solid var(--lavender); text-align: center; }
+footer p { margin: 0; }
+nav { display: flex; gap: 1.5rem; justify-content: flex-end; flex-wrap: wrap; }
+nav a { text-decoration: none; }
+nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+main { width: 88%; max-width: 1200px; margin: 3rem auto; }
+.hero, .card-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+.hero { align-items: center; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.15em; color: var(--plum); font-size: 0.8rem; }
+.subtitle { color: var(--plum); font-family: "Liberation Serif", Georgia, serif; font-size: 1.3rem; font-style: italic; }
+.portrait { margin: 0; padding: 0.5rem; border: 1px solid var(--lavender); background: white; max-width: 320px; width: 100%; justify-self: center; }
+img { display: block; max-width: 100%; height: auto; }
+.portrait img { width: 100%; }
+.resume-button:link, .resume-button:visited { display: inline-block; background: var(--plum); color: white; padding: 0.65rem 1.2rem; text-decoration: none; }
+.resume-button:hover { background: #35203f; }
+.resume-button:active { background: #24142d; }
+section { margin-bottom: 2.5rem; }
+article { padding: 1.2rem; border: 1px solid var(--lavender); background: white; }
+article h3 { margin-top: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.filters button { font: inherit; background: white; color: var(--plum); border: 1px solid var(--plum); padding: 0.4rem 0.8rem; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--plum); color: white; }
+[hidden] { display: none !important; }
+video { max-width: 100%; height: auto; }
+@media (min-width: 760px) {
+  .hero { grid-template-columns: 3fr 2fr; }
+  .card-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.university { color: var(--plum); font-weight: 500; }
+
+.card-photo { width: 100%; max-width: 320px; margin: 0 0 1rem; border-radius: 4px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1rem; }
+@media (min-width: 760px) {
+  .card-photo { float: left; width: 36%; margin: 0 1rem 0.5rem 0; }
+  article { display: flow-root; }
+}
+
+.portrait { box-shadow: 15px -15px var(--lavender); }
+.university { font-weight: 700; }
+.contact-links { align-items: center; }
+.resume-button { border-radius: 4px; }
+article { border-radius: 5px; }
+.filters button:hover { background: var(--lavender); }
+.filters button[aria-pressed="true"]:hover { background: #35203f; }
+#campus { border-top: 1px solid var(--lavender); padding-top: 1rem; }
+.media-grid { display: grid; gap: 1.5rem; grid-template-columns: 1fr; align-items: start; }
+.media-grid video { display: block; width: 100%; max-width: 640px; }
+summary { color: var(--plum); cursor: pointer; font-weight: 700; }
+summary:focus-visible { outline: 3px solid var(--plum); outline-offset: 4px; }
+@media (min-width: 760px) { .media-grid { grid-template-columns: 2fr 1fr; } }
+
+#campus video { border-radius: 5px; }
+.credit { font-size: 0.85rem; color: #62596a; }
+
+.shadowing {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 1rem;
+  align-items: center;
+}
+
+.hospital-photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.hospital-photos img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.hospital-photos figcaption {
+  grid-column: 1 / -1;
+}
+
+@media screen and (min-width: 760px) {
+  .shadowing {
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+  }
+}
+
+main { overflow-wrap: anywhere; }
+.card-grid > *, .hero > *, .media-grid > * { min-width: 0; }
+.card-photo[src="images/villamonte.jpg"] { max-width: 180px; }
+@media (max-width: 759px) {
+  .hospital-photos { grid-template-columns: 1fr; }
+  nav { justify-content: center; gap: 0.9rem; }
+}
+
+.study { max-width: 980px; }
+.study-title { text-align: center; padding: 1rem 0 1.75rem; border-bottom: 1px solid var(--lavender); }
+.study-title .subtitle { font-size: clamp(1.3rem, 2.7vw, 1.7rem); margin: 0 auto 1rem; }
+.study-title .jump-links { margin: 0; }
+.study-body, #findings { display: grid; gap: 2rem; align-items: center; }
+.study-body { margin: 2.5rem 0; }
+.study-body figure { margin: 0; justify-self: center; }
+.study-body img { width: 100%; max-width: 252px; margin: auto; box-shadow: 9px -9px var(--lavender); }
+.study-body figcaption { text-align: center; font-size: .9rem; margin-top: .8rem; color: #62596a; }
+.study h2 { margin: 0 0 .65rem; }
+.study section p:last-child { margin-bottom: 0; }
+#findings { padding: clamp(1.4rem, 4vw, 2.6rem); background: var(--plum); color: white; }
+#findings h2 { color: white; }
+.isolate-chart strong { font: 3rem "Liberation Serif", Georgia, serif; }
+.isolate-chart p { margin: 0 0 1rem; }
+.isolates { display: flex; gap: 1.8%; max-width: 310px; }
+.isolates span { flex: 1; aspect-ratio: 1; border: 1px solid #e5d8eb; border-radius: 50%; }
+.isolates span:nth-child(-n+4) { background: #f7e2a9; border-color: #f7e2a9; }
+@media (min-width: 760px) {
+  .study-body { grid-template-columns: 30% 1fr; gap: 6%; }
+  #findings { grid-template-columns: 1.5fr 1fr; gap: 6%; }
+}

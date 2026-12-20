@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | FrancescaElena V. Pallotta</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="research.html">Research</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">A little about me</p>
+        <h1 id="name">FrancescaElena V. Pallotta</h1>
+        <p class="subtitle">Pre-Medical Student Majoring in Biology and Minoring in Psychology</p>
+        <p class="university">New York University | Class of 2028</p>
+        <p>Hi! My name is FrancescaElena V. Pallotta. I am a junior at New York University studying Biology and minoring in Psychology on the Pre-Med track. I am interested in becoming a pediatric surgeon. Becoming a pediatric surgeon means a lot to me because it allows me to play an important role in restoring the health and happiness of children. Every day, I feel tremendous fulfillment and purpose knowing that one day I can have a direct and positive impact on the lives of young patients and their families.</p>
+        <div class="contact-links">
+          <a class="resume-button" href="documents/resume.pdf">View Résumé</a>
+          <a href="mailto:fvp2012@nyu.edu">Email Me</a>
+          <a href="https://www.linkedin.com/in/francescaelena-pallotta-654877320">LinkedIn</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="images/francesca.jpg"
+               srcset="images/francesca.jpg 1x, images/francesca-2x.jpg 2x"
+               width="320" height="480"
+               alt="FrancescaElena V. Pallotta">
+      </figure>
+    </section>
+    <section id="campus" aria-labelledby="campus-title">
+      <h2 id="campus-title">Explore My Campus</h2>
+      <div class="media-grid">
+        <div>
+          <video controls preload="metadata" width="640" height="360" aria-describedby="campus-description">
+            <source src="media/nyu-tour.mp4" type="video/mp4">
+            Your browser does not support video playback.
+          </video>
+          <p class="credit">Campus footage: <a href="https://www.pexels.com/video/people-hanging-out-and-walking-around-washington-square-on-a-breezy-day-2985407/">Joshua Santos via Pexels</a>.</p>
+        </div>
+        <div>
+          <p>Washington Square Park is at the heart of NYU's Greenwich Village campus.</p>
+          <details id="campus-description">
+            <summary>Video Description</summary>
+            <p>The campus clip shows people spending time near Washington Square Arch on a sunny day. The clip is silent.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p><a href="mailto:fvp2012@nyu.edu">Email Me</a> <span aria-hidden="true">·</span> <a href="https://www.linkedin.com/in/francescaelena-pallotta-654877320">LinkedIn</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yeast Genetics Research | FrancescaElena V. Pallotta</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="research.html" aria-current="page">Research</a>
+    </nav>
+  </header>
+  <main class="study">
+    <div class="study-title">
+      <p class="eyebrow">NYU Molecular and Cell Biology Laboratory · Fall 2026</p>
+      <h1>Yeast Genetics Research</h1>
+      <p class="subtitle">Why do some yeast cells survive exposure to canavanine?</p>
+      <p class="jump-links"><a href="#project">The project</a> · <a href="#findings">Findings</a></p>
+    </div>
+
+    <section class="study-body" id="project">
+      <figure>
+        <img src="images/yeast.jpg" srcset="images/yeast.jpg 1x, images/yeast-2x.jpg 2x"
+             width="180" height="240" alt="Small, cream-colored yeast colonies scattered across an agar plate">
+        <figcaption>Yeast colonies from my lab course</figcaption>
+      </figure>
+      <div>
+        <h2>From colonies to a gene</h2>
+        <p>In my biology lab at NYU, I studied how genetic variation can help yeast survive exposure to canavanine, a toxic compound that resembles the amino acid arginine.</p>
+        <p>My starting point was a question about transport. In <i>Saccharomyces cerevisiae</i>, the protein encoded by <i>CAN1</i> brings arginine into the cell. It can also let canavanine in. Could a change in that protein help explain why some colonies survived?</p>
+        <p>I used a forward genetic screen to identify resistant yeast, then used complementation tests and DNA sequence analysis to investigate the role of <i>CAN1</i>.</p>
+      </div>
+    </section>
+
+    <section id="findings" aria-labelledby="result-title">
+      <div>
+        <h2 id="result-title">What we found</h2>
+        <p>Our class identified nine distinct <i>CAN1</i> variants across 13 resistant yeast isolates. The most frequent variant, G118R, replaces glycine with arginine at position 118 in the protein.</p>
+      </div>
+      <div class="isolate-chart">
+        <strong>4 of 13</strong>
+        <p>resistant isolates carried G118R</p>
+        <div class="isolates" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+    </section>
+    <p><a href="experience.html#experiences">Explore my other experience</a></p>
+  </main>
+  <footer>
+    <p><a href="mailto:fvp2012@nyu.edu">Email Me</a> <span aria-hidden="true">·</span> <a href="https://www.linkedin.com/in/francescaelena-pallotta-654877320">LinkedIn</a></p>
+  </footer>
+</body>
+</html>
